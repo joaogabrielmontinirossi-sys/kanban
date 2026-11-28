@@ -79,7 +79,7 @@ As mesmas ações servem para criar **botões de cartão** (um clique na ficha) 
 Funciona como nos outros aplicativos ([Blocos 2](https://github.com/joaogabrielmontinirossi-sys/blocos2), [Frondosa](https://github.com/joaogabrielmontinirossi-sys/frondosa), [Alvorada](https://github.com/joaogabrielmontinirossi-sys/alvorada.jgmrossi)):
 
 1. **Pasta do Google Drive para computador** (só no `.exe`): grava `kanban-sync.json` em `Meu Drive\Kanban` a cada alteração. Se o Google Drive para computador estiver instalado, já começa ligada; em **Ajustes** dá para desativar, trocar de conta ou escolher outra pasta.
-2. **Conta Google** (`.exe`, site e celular): o mesmo arquivo fica na área privada do aplicativo no seu Google Drive. Usa o mesmo “ID do cliente OAuth” dos outros aplicativos; para o `.exe`, acrescente a origem `http://localhost:47897` no Console do Google.
+2. **Conta Google** (`.exe`, site e celular): o mesmo arquivo fica na pasta “Pepsi Doidão Workspace” do seu Google Drive (antes ficava na área privada do aplicativo, que continua lá como cópia de segurança). Usa o mesmo “ID do cliente OAuth” dos outros aplicativos; para o `.exe`, acrescente a origem `http://localhost:47897` no Console do Google.
 
 Alterações feitas em dois aparelhos são mescladas por registro: vale a versão mais recente de cada quadro, lista, cartão, etiqueta, membro, comentário, regra ou modelo, e as exclusões também são propagadas.
 
